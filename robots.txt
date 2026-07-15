@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spetri.github.io/dhesc-flying-club-preview/sitemap.xml
